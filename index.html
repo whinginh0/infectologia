@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Atlas Visual da Infectologia - Guia Prático e Ilustrado</title>
+  <meta name="description"
+    content="Consulte os principais agentes infecciosos e manifestações clínicas de forma rápida, prática e visual. Mais de 350 páginas ilustradas em 5 Atlas Visuais completos.">
+
+  <!-- OpenGraph Tags -->
+  <meta property="og:title" content="Atlas Visual da Infectologia">
+  <meta property="og:description" content="5 Atlas Visuais com mais de 350 páginas ilustradas para estudantes e profissionais da saúde.">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+
+  <!-- CSS Separado -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- JS Separado -->
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <div class="page-container">
+
+    <!-- -------------------------------------------------------------
+         1. BARRA FIXA NO TOPO COM CRONÔMETRO
+         ------------------------------------------------------------- -->
+    <header class="top-bar">
+      <div class="top-bar-content">
+        <span class="top-bar-label">Oferta expira em:</span>
+        <div class="top-bar-timer" id="timer-display" aria-label="Cronômetro regressivo da oferta">
+          <span class="timer-unit" id="timer-h">00</span>
+          <span class="timer-sep">:</span>
+          <span class="timer-unit" id="timer-m">00</span>
+          <span class="timer-sep">:</span>
+          <span class="timer-unit" id="timer-s">00</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- -------------------------------------------------------------
+         2. HEADLINE & HERO SECTION
+         ------------------------------------------------------------- -->
+    <section class="hero-section">
+      <span class="hero-tag">MATERIAL VISUAL PARA ESTUDANTES E PROFISSIONAIS DA SAÚDE</span>
+
+      <h1 class="hero-headline-1" id="headline-p">
+        ATLAS VISUAL DA <br> <span class="hl-cyan">INFECTOLOGIA</span>
+      </h1>
+
+      <p class="hero-headline-2" id="headline-s">
+        Tenha acesso a 5 Atlas Visuais com mais de 350 páginas ilustradas para identificar e consultar rapidamente doenças infecciosas, bactérias, vírus, fungos, parasitas e seus principais sinais clínicos, tudo organizado de forma prática e visual.
+      </p>
+
+      <div class="hero-mockup-wrapper">
+        <img class="responsive-img hero-mockup-img" src="https://i.ibb.co/9mCk4gG0/image.png"
+          alt="Atlas Visual da Infectologia - Capa do Material" width="500" height="375">
+      </div>
+
+      <div style="padding: 0 4px;">
+        <a href="#planos" class="btn btn-azul hero-cta-btn">
+          QUERO GARANTIR MEU ACESSO &nbsp;➔
+        </a>
+      </div>
+      <p class="hero-cta-subtitle">
+        Acesso imediato • Pagamento único • Material digital
+      </p>
+
+
+    </section>
+
+    <!-- -------------------------------------------------------------
+         3. SEÇÃO “PARA QUEM É ESTE MATERIAL”
+         ------------------------------------------------------------- -->
+    <section class="audience-section section-spacing">
+      <div class="section-header">
+        <h2 class="section-title"><span class="hl-cyan">Para quem é</span> este material?</h2>
+        <p class="section-subtitle">Este material foi desenvolvido especialmente para:</p>
+      </div>
+
+      <div class="audience-grid">
+        <!-- Card 1 -->
+        <div class="audience-card fade-in-element">
+          <div class="audience-card-icon"><img src="https://i.ibb.co/ccD58QvQ/image.png" alt="Estudantes da Área da Saúde"></div>
+          <h3 class="audience-card-title">Estudantes da Área da Saúde</h3>
+          <p class="audience-card-desc">Para quem deseja complementar os estudos com conteúdos visuais, organizados e de rápida consulta durante internatos e provas.</p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="audience-card fade-in-element">
+          <div class="audience-card-icon"><img src="https://i.ibb.co/tG0cShf/image.png" alt="Profissionais da Saúde"></div>
+          <h3 class="audience-card-title">Profissionais da Saúde</h3>
+          <p class="audience-card-desc">Para médicos, enfermeiros e biomédicos que procuram um material de apoio visual para revisar conceitos e consultar informações na prática.</p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="audience-card fade-in-element">
+          <div class="audience-card-icon"><img src="https://i.ibb.co/xqQfZjzD/image.png" alt="Técnicos e Residentes"></div>
+          <h3 class="audience-card-title">Técnicos e Residentes</h3>
+          <p class="audience-card-desc">Para quem participa de rotinas clínicas, laboratoriais, hospitalares ou acadêmicas e necessita de respostas agilizadas.</p>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="audience-card fade-in-element">
+          <div class="audience-card-icon"><img src="https://i.ibb.co/rKY2LNRM/image.png" alt="Professores e Pesquisadores"></div>
+          <h3 class="audience-card-title">Professores e Pesquisadores</h3>
+          <p class="audience-card-desc">Para quem deseja utilizar um material visual como apoio didático em estudos, apresentações e revisões científicas.</p>
+        </div>
+      </div>
+
+      <div style="background-color: var(--branco); border: 2px dashed var(--texto-escuro); border-radius: var(--borda-raio-sm); padding: 14px 16px; text-align: center; font-size: 0.78rem; font-weight: 800; color: var(--azul-escuro); margin-top: 16px; box-shadow: 3px 3px 0px var(--texto-escuro);">
+        💡 Indicado para estudantes e profissionais de Medicina, Enfermagem, Biomedicina, Farmácia, Microbiologia, Análises Clínicas e áreas correlatas.
+      </div>
+    </section>
+
+    <!-- -------------------------------------------------------------
+         4. SEÇÃO DE APRESENTAÇÃO DO PRODUTO & 15 MÓDULOS
+         ------------------------------------------------------------- -->
+    <section class="modules-section section-spacing">
+      <div class="section-header">
+        <h2 class="section-title">150 tópicos organizados em <span class="hl-cyan">15 módulos</span></h2>
+        <p class="section-subtitle">Encontre rapidamente o assunto que deseja consultar, sem precisar percorrer conteúdos desorganizados.</p>
+      </div>
+
+      <div class="modules-grid">
+        <div class="module-card fade-in-element">
+          <div class="module-num">01</div>
+          <div class="module-info">
+            <h3 class="module-title">Fundamentos da Infectologia</h3>
+            <p class="module-desc">Conceitos essenciais, cadeia epidemiológica e mecanismos de defesa.</p>
+            <span class="module-badge">10 TÓPICOS</span>
+          </div>
+        </div>
+
+        <div class="module-card fade-in-element">
+          <div class="module-num">02</div>
+          <div class="module-info">
+            <h3 class="module-title">Infecções Respiratórias</h3>
+            <p class="module-desc">Pneumonias, IVAS, tuberculose e infecções parenquimatosas.</p>
+            <span class="module-badge">10 TÓPICOS</span>
+          </div>
+        </div>
+
+        <div class="module-card fade-in-element">
+          <div class="module-num">03</div>
+          <div class="module-info">
+            <h3 class="module-title">Infecções Virais</h3>
+            <p class="module-desc">Arboviroses, Dengue, Zika, Chikungunya, exantemas e hepatites.</p>
+            <span class="module-badge">10 TÓPICOS</span>
+          </div>
+        </div>
+
+        <div class="module-card fade-in-element">
+          <div class="module-num">04</div>
+          <div class="module-info">
+            <h3 class="module-title">Infecções Bacterianas</h3>
+            <p class="module-desc">Sepsis, bacteremias, infecções por cocos e bacilos gram-positivos/negativos.</p>
+            <span class="module-badge">10 TÓPICOS</span>
+          </div>
+        </div>
+
+        <div class="module-card fade-in-element">
+          <div class="module-num">05</div>
+          <div class="module-info">
+            <h3 class="module-title">Infecções Sexualmente Transmissíveis (ISTs)</h3>
+            <p class="module-desc">Sífilis, HIV, gonorreia, clamídia e úlceras genitais organizadas.</p>
+            <span class="module-badge">10 TÓPICOS</span>
+          </div>
+        </div>
+
+        <div class="module-card fade-in-element">
+          <div class="module-num">06</div>
+          <div class="module-info">
+            <h3 class="module-title">Infecções em Imunossuprimidos</h3>
+            <p class="module-desc">Manifestações em transplantados, oncológicos e pacientes vivendo com HIV.</p>
+            <span class="module-badge">10 TÓPICOS</span>
+          </div>
+        </div>
+
+        <div class="module-card fade-in-element">
+          <div class="module-num">07</div>
+          <div class="module-info">
+            <h3 class="module-title">Infecções Emergentes e Zoonoses</h3>
+            <p class="module-desc">Febre amarela, raiva, leptospirose, brucelose e infecções zoonóticas.</p>
+            <span class="module-badge">10 TÓPICOS</span>
+          </div>
+        </div>
+
+        <div class="module-card fade-in-element">
+          <div class="module-num">08</div>
+          <div class="module-info">
+            <h3 class="module-title">Doenças Tropicais e Transmitidas por Vetores</h3>
+            <p class="module-desc">Malária, leishmanioses, doença de Chagas e patologias tropicais.</p>
+            <span class="module-badge">10 TÓPICOS</span>
+          </div>
+        </div>
+
+        <div class="module-card fade-in-element">
+          <div class="module-num">09</div>
+          <div class="module-info">
+            <h3 class="module-title">Micoses, Parasitoses e Oportunistas</h3>
+            <p class="module-desc">Candidíase, aspergilose, criptococose, histoplasmose e parasitoses.</p>
+            <span class="module-badge">10 TÓPICOS</span>
+          </div>
+        </div>
+
+        <div class="module-card fade-in-element">
+          <div class="module-num">10</div>
+          <div class="module-info">
+            <h3 class="module-title">Infecções Relacionadas à Assistência (IRAS)</h3>
+            <p class="module-desc">Sonda vesical, ventilação mecânica e germes multirresistentes.</p>
+            <span class="module-badge">10 TÓPICOS</span>
+          </div>
+        </div>
+
+        <div class="module-card fade-in-element">
+          <div class="module-num">11</div>
+          <div class="module-info">
+            <h3 class="module-title">Infecções do Sistema Nervoso Central</h3>
+            <p class="module-desc">Meningites bacterianas, virais, encefalites e neuroinfecções fúngicas.</p>
+            <span class="module-badge">10 TÓPICOS</span>
+          </div>
+        </div>
+
+        <div class="module-card fade-in-element">
+          <div class="module-num">12</div>
+          <div class="module-info">
+            <h3 class="module-title">Infecções Cardiovasculares e Endovasculares</h3>
+            <p class="module-desc">Endocardite infecciosa, infecções de cateteres e próteses.</p>
+            <span class="module-badge">10 TÓPICOS</span>
+          </div>
+        </div>
+
+        <div class="module-card fade-in-element">
+          <div class="module-num">13</div>
+          <div class="module-info">
+            <h3 class="module-title">Infecções de Pele e Partes Moles</h3>
+            <p class="module-desc">Erisipela, celulite, fasciíte necrotizante e infecções cirúrgicas.</p>
+            <span class="module-badge">10 TÓPICOS</span>
+          </div>
+        </div>
+
+        <div class="module-card fade-in-element">
+          <div class="module-num">14</div>
+          <div class="module-info">
+            <h3 class="module-title">Infecções Osteoarticulares</h3>
+            <p class="module-desc">Osteomielite aguda/crônica, artrite séptica e infecções ortopédicas.</p>
+            <span class="module-badge">10 TÓPICOS</span>
+          </div>
+        </div>
+
+        <div class="module-card fade-in-element">
+          <div class="module-num">15</div>
+          <div class="module-info">
+            <h3 class="module-title">Infecções Gastrointestinais e Intra-Abdominais</h3>
+            <p class="module-desc">Gastroenterites, peritonite, peritonite espontânea e abscesso hepático.</p>
+            <span class="module-badge">10 TÓPICOS</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- -------------------------------------------------------------
+         5. SEÇÃO “O QUE VOCÊ VAI RECEBER” & CARROSSÉIS
+         ------------------------------------------------------------- -->
+    <section class="receive-section section-spacing">
+      <div class="section-header">
+        <h2 class="section-title">Veja um pouco do <span class="hl-cyan">que vai receber</span></h2>
+        <p class="section-subtitle">Um material completo, colorido e organizado para utilizar sempre que precisar.</p>
+      </div>
+
+      <!-- PRIMEIRO CARROSSEL (PARA A DIREITA) -->
+      <div class="marquee-container" id="marquee-r">
+        <div class="marquee-track marquee-to-right">
+          <img class="carousel-card-img" src="https://i.ibb.co/dCV6Lxp/00-Capa.png" alt="Demonstração 01" width="260" height="368" loading="lazy">
+          <img class="carousel-card-img" src="https://i.ibb.co/wryhMCCN/Modulo-01-Topico-001.png" alt="Demonstração 02" width="260" height="368" loading="lazy">
+          <img class="carousel-card-img" src="https://i.ibb.co/qFsVNRFw/Modulo-01-Topico-006.png" alt="Demonstração 03" width="260" height="368" loading="lazy">
+          <img class="carousel-card-img" src="https://i.ibb.co/HLL37Ks1/Modulo-02-Topico-011.png" alt="Demonstração 04" width="260" height="368" loading="lazy">
+          <img class="carousel-card-img" src="https://i.ibb.co/DDfHTT3p/Modulo-02-Topico-016.png" alt="Demonstração 05" width="260" height="368" loading="lazy">
+          <img class="carousel-card-img" src="https://i.ibb.co/LDBLWpr9/Modulo-03-Topico-021.png" alt="Demonstração 06" width="260" height="368" loading="lazy">
+          <img class="carousel-card-img" src="https://i.ibb.co/LdD2xYZd/Modulo-03-Topico-026.png" alt="Demonstração 07" width="260" height="368" loading="lazy">
+          <img class="carousel-card-img" src="https://i.ibb.co/hxW8wyK1/Modulo-04-Topico-031.png" alt="Demonstração 08" width="260" height="368" loading="lazy">
+          <img class="carousel-card-img" src="https://i.ibb.co/4yR1n0C/Modulo-04-Topico-036.png" alt="Demonstração 09" width="260" height="368" loading="lazy">
+          <img class="carousel-card-img" src="https://i.ibb.co/DH2nH5SG/Modulo-05-Topico-041.png" alt="Demonstração 10" width="260" height="368" loading="lazy">
+          <img class="carousel-card-img" src="https://i.ibb.co/y17qwkt/Modulo-05-Topico-046.png" alt="Demonstração 11" width="260" height="368" loading="lazy">
+          <img class="carousel-card-img" src="https://i.ibb.co/67c8k4SY/Modulo-06-Topico-051.png" alt="Demonstração 12" width="260" height="368" loading="lazy">
+          <img class="carousel-card-img" src="https://i.ibb.co/Rkqv7LD3/Modulo-06-Topico-056.png" alt="Demonstração 13" width="260" height="368" loading="lazy">
+          <img class="carousel-card-img" src="https://i.ibb.co/0jdNK9TW/Modulo-07-Topico-061.png" alt="Demonstração 14" width="260" height="368" loading="lazy">
+          <img class="carousel-card-img" src="https://i.ibb.co/V0jQnMQq/Modulo-07-Topico-066.png" alt="Demonstração 15" width="260" height="368" loading="lazy">
+          <!-- Duplicado para efeito de loop infinito -->
+          <img class="carousel-card-img" src="https://i.ibb.co/dCV6Lxp/00-Capa.png" alt="Demonstração 01" width="260" height="368" loading="lazy">
+          <img class="carousel-card-img" src="https://i.ibb.co/wryhMCCN/Modulo-01-Topico-001.png" alt="Demonstração 02" width="260" height="368" loading="lazy">
+          <img class="carousel-card-img" src="https://i.ibb.co/qFsVNRFw/Modulo-01-Topico-006.png" alt="Demonstração 03" width="260" height="368" loading="lazy">
+          <img class="carousel-card-img" src="https://i.ibb.co/HLL37Ks1/Modulo-02-Topico-011.png" alt="Demonstração 04" width="260" height="368" loading="lazy">
+          <img class="carousel-card-img" src="https://i.ibb.co/DDfHTT3p/Modulo-02-Topico-016.png" alt="Demonstração 05" width="260" height="368" loading="lazy">
+          <img class="carousel-card-img" src="https://i.ibb.co/LDBLWpr9/Modulo-03-Topico-021.png" alt="Demonstração 06" width="260" height="368" loading="lazy">
+          <img class="carousel-card-img" src="https://i.ibb.co/LdD2xYZd/Modulo-03-Topico-026.png" alt="Demonstração 07" width="260" height="368" loading="lazy">
+          <img class="carousel-card-img" src="https://i.ibb.co/hxW8wyK1/Modulo-04-Topico-031.png" alt="Demonstração 08" width="260" height="368" loading="lazy">
+          <img class="carousel-card-img" src="https://i.ibb.co/4yR1n0C/Modulo-04-Topico-036.png" alt="Demonstração 09" width="260" height="368" loading="lazy">
+          <img class="carousel-card-img" src="https://i.ibb.co/DH2nH5SG/Modulo-05-Topico-041.png" alt="Demonstração 10" width="260" height="368" loading="lazy">
+          <img class="carousel-card-img" src="https://i.ibb.co/y17qwkt/Modulo-05-Topico-046.png" alt="Demonstração 11" width="260" height="368" loading="lazy">
+          <img class="carousel-card-img" src="https://i.ibb.co/67c8k4SY/Modulo-06-Topico-051.png" alt="Demonstração 12" width="260" height="368" loading="lazy">
+          <img class="carousel-card-img" src="https://i.ibb.co/Rkqv7LD3/Modulo-06-Topico-056.png" alt="Demonstração 13" width="260" height="368" loading="lazy">
+          <img class="carousel-card-img" src="https://i.ibb.co/0jdNK9TW/Modulo-07-Topico-061.png" alt="Demonstração 14" width="260" height="368" loading="lazy">
+          <img class="carousel-card-img" src="https://i.ibb.co/V0jQnMQq/Modulo-07-Topico-066.png" alt="Demonstração 15" width="260" height="368" loading="lazy">
+        </div>
+      </div>
+
+      <!-- SEGUNDO CARROSSEL (PARA A ESQUERDA) -->
+      <div class="marquee-container" id="marquee-l">
+        <div class="marquee-track marquee-to-left">
+          <img class="carousel-card-img" src="https://i.ibb.co/LMgYY4z/Modulo-08-Topico-071.png" alt="Demonstração 16" width="260" height="368" loading="lazy">
+          <img class="carousel-card-img" src="https://i.ibb.co/Y54zFWf/Modulo-08-Topico-076.png" alt="Demonstração 17" width="260" height="368" loading="lazy">
+          <img class="carousel-card-img" src="https://i.ibb.co/Wv5qvB7n/Modulo-09-Topico-081.png" alt="Demonstração 18" width="260" height="368" loading="lazy">
+          <img class="carousel-card-img" src="https://i.ibb.co/MxqrpMCT/Modulo-09-Topico-086.png" alt="Demonstração 19" width="260" height="368" loading="lazy">
+          <img class="carousel-card-img" src="https://i.ibb.co/SD4nT88n/Modulo-10-Topico-091.png" alt="Demonstração 20" width="260" height="368" loading="lazy">
+          <img class="carousel-card-img" src="https://i.ibb.co/wZwHpfc8/Modulo-10-Topico-096.png" alt="Demonstração 21" width="260" height="368" loading="lazy">
+          <img class="carousel-card-img" src="https://i.ibb.co/NnssCdB2/Modulo-11-Topico-101.png" alt="Demonstração 22" width="260" height="368" loading="lazy">
+          <img class="carousel-card-img" src="https://i.ibb.co/XxNCZYnt/Modulo-11-Topico-106.png" alt="Demonstração 23" width="260" height="368" loading="lazy">
+          <img class="carousel-card-img" src="https://i.ibb.co/WvzT923q/Modulo-12-Topico-111.png" alt="Demonstração 24" width="260" height="368" loading="lazy">
+          <img class="carousel-card-img" src="https://i.ibb.co/21MyPyJV/Modulo-12-Topico-116.png" alt="Demonstração 25" width="260" height="368" loading="lazy">
+          <img class="carousel-card-img" src="https://i.ibb.co/jkCkYtzD/Modulo-13-Topico-121.png" alt="Demonstração 26" width="260" height="368" loading="lazy">
+          <img class="carousel-card-img" src="https://i.ibb.co/YF02W1MF/Modulo-13-Topico-126.png" alt="Demonstração 27" width="260" height="368" loading="lazy">
+          <img class="carousel-card-img" src="https://i.ibb.co/dndkKRm/Modulo-14-Topico-131.png" alt="Demonstração 28" width="260" height="368" loading="lazy">
+          <img class="carousel-card-img" src="https://i.ibb.co/QFBdjP2F/Modulo-14-Topico-136.png" alt="Demonstração 29" width="260" height="368" loading="lazy">
+          <img class="carousel-card-img" src="https://i.ibb.co/Y7B74gQM/Modulo-15-Topico-145.png" alt="Demonstração 30" width="260" height="368" loading="lazy">
+          <!-- Duplicado para efeito de loop infinito -->
+          <img class="carousel-card-img" src="https://i.ibb.co/LMgYY4z/Modulo-08-Topico-071.png" alt="Demonstração 16" width="260" height="368" loading="lazy">
+          <img class="carousel-card-img" src="https://i.ibb.co/Y54zFWf/Modulo-08-Topico-076.png" alt="Demonstração 17" width="260" height="368" loading="lazy">
+          <img class="carousel-card-img" src="https://i.ibb.co/Wv5qvB7n/Modulo-09-Topico-081.png" alt="Demonstração 18" width="260" height="368" loading="lazy">
+          <img class="carousel-card-img" src="https://i.ibb.co/MxqrpMCT/Modulo-09-Topico-086.png" alt="Demonstração 19" width="260" height="368" loading="lazy">
+          <img class="carousel-card-img" src="https://i.ibb.co/SD4nT88n/Modulo-10-Topico-091.png" alt="Demonstração 20" width="260" height="368" loading="lazy">
+          <img class="carousel-card-img" src="https://i.ibb.co/wZwHpfc8/Modulo-10-Topico-096.png" alt="Demonstração 21" width="260" height="368" loading="lazy">
+          <img class="carousel-card-img" src="https://i.ibb.co/NnssCdB2/Modulo-11-Topico-101.png" alt="Demonstração 22" width="260" height="368" loading="lazy">
+          <img class="carousel-card-img" src="https://i.ibb.co/XxNCZYnt/Modulo-11-Topico-106.png" alt="Demonstração 23" width="260" height="368" loading="lazy">
+          <img class="carousel-card-img" src="https://i.ibb.co/WvzT923q/Modulo-12-Topico-111.png" alt="Demonstração 24" width="260" height="368" loading="lazy">
+          <img class="carousel-card-img" src="https://i.ibb.co/21MyPyJV/Modulo-12-Topico-116.png" alt="Demonstração 25" width="260" height="368" loading="lazy">
+          <img class="carousel-card-img" src="https://i.ibb.co/jkCkYtzD/Modulo-13-Topico-121.png" alt="Demonstração 26" width="260" height="368" loading="lazy">
+          <img class="carousel-card-img" src="https://i.ibb.co/YF02W1MF/Modulo-13-Topico-126.png" alt="Demonstração 27" width="260" height="368" loading="lazy">
+          <img class="carousel-card-img" src="https://i.ibb.co/dndkKRm/Modulo-14-Topico-131.png" alt="Demonstração 28" width="260" height="368" loading="lazy">
+          <img class="carousel-card-img" src="https://i.ibb.co/QFBdjP2F/Modulo-14-Topico-136.png" alt="Demonstração 29" width="260" height="368" loading="lazy">
+          <img class="carousel-card-img" src="https://i.ibb.co/Y7B74gQM/Modulo-15-Topico-145.png" alt="Demonstração 30" width="260" height="368" loading="lazy">
+        </div>
+      </div>
+
+      <p class="demo-info-text">
+        Essas são apenas algumas demonstrações. O material completo reúne mais de 350 páginas ilustradas.
+      </p>
+    </section>
+
+    <!-- -------------------------------------------------------------
+         6. SEÇÃO DE BÔNUS EXCLUSIVOS
+         ------------------------------------------------------------- -->
+    <section class="bonus-section section-spacing">
+      <div class="section-header">
+        <h2 class="section-title">Você receberá <span class="hl-cyan">4 bônus</span> exclusivos</h2>
+        <p class="section-subtitle">Materiais adicionais criados para completar sua experiência e aumentar ainda mais as possibilidades de consulta.</p>
+      </div>
+
+      <div class="bonus-container">
+        <!-- BÔNUS 1 -->
+        <div class="bonus-card fade-in-element">
+          <span class="bonus-badge">BÔNUS 1</span>
+          <div class="bonus-image-wrapper">
+            <img class="lazy-img" src="https://i.ibb.co/nNqXpZRF/image.png" alt="Capa Bônus 1" width="640" height="360" loading="lazy">
+          </div>
+          <h3 class="bonus-title">[NOME_DO_BONUS_1]</h3>
+          <p class="bonus-desc">[DESCRICAO_BREVE_DO_BONUS_1]</p>
+          <p class="bonus-price">De <span>[VALOR_BONUS_1]</span> por <strong>R$ 0,00</strong></p>
+        </div>
+
+        <!-- BÔNUS 2 -->
+        <div class="bonus-card fade-in-element">
+          <span class="bonus-badge">BÔNUS 2</span>
+          <div class="bonus-image-wrapper">
+            <img class="lazy-img" src="https://i.ibb.co/k2BFbL1M/image.png" alt="Capa Bônus 2" width="640" height="360" loading="lazy">
+          </div>
+          <h3 class="bonus-title">[NOME_DO_BONUS_2]</h3>
+          <p class="bonus-desc">[DESCRICAO_BREVE_DO_BONUS_2]</p>
+          <p class="bonus-price">De <span>[VALOR_BONUS_2]</span> por <strong>R$ 0,00</strong></p>
+        </div>
+
+        <!-- BÔNUS 3 -->
+        <div class="bonus-card fade-in-element">
+          <span class="bonus-badge">BÔNUS 3</span>
+          <div class="bonus-image-wrapper">
+            <img class="lazy-img" src="https://i.ibb.co/Mxt7vvVd/image.png" alt="Capa Bônus 3" width="640" height="360" loading="lazy">
+          </div>
+          <h3 class="bonus-title">[NOME_DO_BONUS_3]</h3>
+          <p class="bonus-desc">[DESCRICAO_BREVE_DO_BONUS_3]</p>
+          <p class="bonus-price">De <span>[VALOR_BONUS_3]</span> por <strong>R$ 0,00</strong></p>
+        </div>
+
+        <!-- BÔNUS 4 -->
+        <div class="bonus-card fade-in-element">
+          <span class="bonus-badge">BÔNUS 4</span>
+          <div class="bonus-image-wrapper">
+            <img class="lazy-img" src="https://i.ibb.co/Q3FbGfgj/image.png" alt="Capa Bônus 4" width="640" height="360" loading="lazy">
+          </div>
+          <h3 class="bonus-title">[NOME_DO_BONUS_4]</h3>
+          <p class="bonus-desc">[DESCRICAO_BREVE_DO_BONUS_4]</p>
+          <p class="bonus-price">De <span>[VALOR_BONUS_4]</span> por <strong>R$ 0,00</strong></p>
+        </div>
+      </div>
+
+      <!-- RESUMO DOS BÔNUS -->
+      <div class="bonus-summary-box fade-in-element">
+        <h3 class="summary-title">SOMANDO TUDO O QUE VOCÊ VAI LEVAR:</h3>
+
+        <ul class="summary-list">
+          <li>
+            <span class="val-label">[NOME_DO_BONUS_1]</span>
+            <span>[VALOR_BONUS_1]</span>
+          </li>
+          <li>
+            <span class="val-label">[NOME_DO_BONUS_2]</span>
+            <span>[VALOR_BONUS_2]</span>
+          </li>
+          <li>
+            <span class="val-label">[NOME_DO_BONUS_3]</span>
+            <span>[VALOR_BONUS_3]</span>
+          </li>
+          <li>
+            <span class="val-label">[NOME_DO_BONUS_4]</span>
+            <span>[VALOR_BONUS_4]</span>
+          </li>
+        </ul>
+
+        <p class="summary-total">VALOR TOTAL DOS BÔNUS: <span>[VALOR_TOTAL_DOS_BONUS]</span></p>
+
+        <p class="summary-highlight-title">MAS HOJE VOCÊ LEVA TODOS POR:</p>
+
+        <div class="summary-free-badge">
+          <span class="summary-free-val">R$ 0,00</span>
+          <span class="summary-free-tag">GRÁTIS</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- -------------------------------------------------------------
+         7. SEÇÃO DE PLANOS
+         ------------------------------------------------------------- -->
+    <section class="plans-section section-spacing" id="planos">
+      <div class="section-header">
+        <p class="section-tag">ESCOLHA O SEU PLANO</p>
+        <h2 class="section-title">Escolha o Melhor Plano <span class="hl-cyan">Para Você!</span></h2>
+
+        <div class="plans-timer-label">
+          <span>⏳</span> OFERTA LIMITADA — TERMINA EM:
+        </div>
+
+        <div class="plans-timer-container">
+          <div class="plans-timer-card">
+            <span class="plans-timer-num" id="plans-timer-h">00</span>
+            <span class="plans-timer-unit">HORAS</span>
+          </div>
+          <span class="plans-timer-sep">:</span>
+          <div class="plans-timer-card">
+            <span class="plans-timer-num" id="plans-timer-m">00</span>
+            <span class="plans-timer-unit">MINUTOS</span>
+          </div>
+          <span class="plans-timer-sep">:</span>
+          <div class="plans-timer-card">
+            <span class="plans-timer-num" id="plans-timer-s">00</span>
+            <span class="plans-timer-unit">SEGUNDOS</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="plans-container">
+
+        <!-- PLANO BÁSICO -->
+        <div class="plan-card fade-in-element">
+          <h3 class="plan-title">PLANO BÁSICO</h3>
+          <p class="plan-subheadline">Para quem deseja começar somente com o material principal.</p>
+
+          <div class="plan-price-label">ACESSO IMEDIATO POR:</div>
+          <div class="plan-price"><span class="plan-price-amount"><span>R$</span>29,90</span> <span class="plan-price-subtext">/ Pagamento único</span></div>
+
+          <ul class="plan-features">
+            <li>[NOME_DO_MATERIAL_PRINCIPAL]</li>
+            <li>Acesso vitalício</li>
+            <li>Pagamento único</li>
+            <li>Acesso enviado para o e-mail de compra</li>
+            <li>Material digital</li>
+            <li>Acesso pelo celular, tablet ou computador</li>
+            <li class="inactive">✕ [NOME_DO_BONUS_1]</li>
+            <li class="inactive">✕ [NOME_DO_BONUS_2]</li>
+            <li class="inactive">✕ [NOME_DO_BONUS_3]</li>
+            <li class="inactive">✕ [NOME_DO_BONUS_4]</li>
+          </ul>
+
+          <button type="button" class="btn btn-verde" id="basic-plan-trigger">
+            QUERO SOMENTE O PLANO BÁSICO
+          </button>
+        </div>
+
+        <!-- POP-UP PROMOCIONAL DO PLANO BÁSICO (MODAL) -->
+        <div class="modal-overlay" id="promo-modal" aria-hidden="true" role="dialog" aria-labelledby="modal-title">
+          <div class="modal-card">
+            <button class="modal-close" id="close-modal-btn" aria-label="Fechar popup">&times;</button>
+
+            <h3 class="modal-title" id="modal-title">ESPERE! TEMOS UMA OFERTA ESPECIAL PARA VOCÊ</h3>
+
+            <p class="modal-text">
+              Antes de continuar somente com o Plano Básico, você pode liberar também os quatro bônus por uma condição especial.
+            </p>
+
+            <div class="modal-price-box">
+              <span class="modal-price-label">Leve o Plano Completo por apenas:</span>
+              <div class="modal-price-val"><span>R$</span>37,90</div>
+            </div>
+
+            <a href="[LINK_CHECKOUT_PROMOCIONAL_17_90]" class="btn btn-verde modal-btn">
+              SIM, QUERO O PLANO COMPLETO POR R$ 37,90
+            </a>
+
+            <div>
+              <a href="[LINK_CHECKOUT_BASICO_9_90]" class="modal-link" id="decline-promo-link">
+                Não, quero continuar somente com o Plano Básico por R$ 29,90
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- PLANO COMPLETO -->
+        <div class="plan-card plan-card-featured fade-in-element">
+          <span class="plan-badge">MAIS ESCOLHIDO</span>
+
+          <h3 class="plan-title">PLANO COMPLETO</h3>
+          <p class="plan-subheadline">A opção completa para receber o material principal e todos os 4 bônus.</p>
+
+          <div class="plan-price-label">ACESSO IMEDIATO POR:</div>
+          <div class="plan-price"><span class="plan-price-amount">[PRECO_DO_PLANO_COMPLETO]</span> <span class="plan-price-subtext">/ Pagamento único</span></div>
+
+          <div class="plan-mockup-wrapper">
+            <img class="plan-mockup-img lazy-img" src="https://i.ibb.co/9mCk4gG0/image.png"
+              alt="Atlas Visual da Infectologia - Capa do Material" width="500" height="375" loading="lazy">
+          </div>
+
+          <ul class="plan-features">
+            <li>[NOME_DO_MATERIAL_PRINCIPAL]</li>
+            <li>Acesso vitalício</li>
+            <li>Pagamento único</li>
+            <li>Acesso enviado para o e-mail de compra</li>
+            <li>Material digital</li>
+          </ul>
+
+          <div class="plan-bonus-box">
+            <div class="plan-bonus-box-title">
+              🎁 BÔNUS EXCLUSIVOS (VALOR: [VALOR_TOTAL_DOS_BONUS] POR R$ 0,00):
+            </div>
+
+            <div class="plan-bonus-item">
+              <div class="plan-bonus-icon">🎁</div>
+              <div class="plan-bonus-name">[NOME_DO_BONUS_1]</div>
+            </div>
+
+            <div class="plan-bonus-item">
+              <div class="plan-bonus-icon">🎁</div>
+              <div class="plan-bonus-name">[NOME_DO_BONUS_2]</div>
+            </div>
+
+            <div class="plan-bonus-item">
+              <div class="plan-bonus-icon">🎁</div>
+              <div class="plan-bonus-name">[NOME_DO_BONUS_3]</div>
+            </div>
+
+            <div class="plan-bonus-item">
+              <div class="plan-bonus-icon">🎁</div>
+              <div class="plan-bonus-name">[NOME_DO_BONUS_4]</div>
+            </div>
+          </div>
+
+          <a href="[LINK_CHECKOUT_PLANO_COMPLETO]" class="btn btn-verde">
+            QUERO O PLANO COMPLETO
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- -------------------------------------------------------------
+         8. GARANTIA DE SETE DIAS
+         ------------------------------------------------------------- -->
+    <section class="warranty-section section-spacing">
+      <img class="warranty-badge-img" src="https://i.ibb.co/Wpg9JqmC/image.png" alt="Selo 7 Dias de Garantia" width="240" height="240">
+
+      <span class="warranty-subtitle">GARANTIA INCONDICIONAL</span>
+      <h2 class="warranty-title">Sua Satisfação é Prioridade</h2>
+
+      <p class="warranty-text">
+        Se em até 7 dias você não amar a experiência com o material, <span class="hl-cyan">devolvemos 100% do seu dinheiro</span>. Sem perguntas, sem burocracia.
+      </p>
+    </section>
+
+    <!-- -------------------------------------------------------------
+         9. SEÇÃO DE FAQ
+         ------------------------------------------------------------- -->
+    <section class="faq-section section-spacing">
+      <div class="section-header">
+        <h2 class="section-title">Perguntas <span class="hl-cyan">Frequentes</span></h2>
+      </div>
+
+      <div class="faq-container">
+        <!-- FAQ 1 -->
+        <div class="faq-item">
+          <button class="faq-trigger" aria-expanded="false">
+            Como receberei o material?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-content">
+            <div class="faq-content-inner">
+              O acesso é enviado imediatamente para o seu e-mail após a confirmação do pagamento.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="faq-item">
+          <button class="faq-trigger" aria-expanded="false">
+            O material é físico ou digital?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-content">
+            <div class="faq-content-inner">
+              O produto é 100% digital. Nenhum material físico é enviado pelos Correios, permitindo acesso imediato.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="faq-item">
+          <button class="faq-trigger" aria-expanded="false">
+            Posso imprimir o conteúdo?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-content">
+            <div class="faq-content-inner">
+              Sim! O arquivo em PDF pode ser impresso para estudo pessoal sempre que você desejar.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="faq-item">
+          <button class="faq-trigger" aria-expanded="false">
+            Quantas páginas e materiais receberei?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-content">
+            <div class="faq-content-inner">
+              No plano completo você recebe 5 Atlas Visuais reunindo mais de 350 páginas ilustradas.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 5 -->
+        <div class="faq-item">
+          <button class="faq-trigger" aria-expanded="false">
+            O conteúdo substitui acompanhamento profissional?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-content">
+            <div class="faq-content-inner">
+              Não. O material possui finalidade exclusivamente educacional e de consulta acadêmica. Não substitui diagnóstico ou conduta médica.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 6 -->
+        <div class="faq-item">
+          <button class="faq-trigger" aria-expanded="false">
+            Como funciona a garantia?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-content">
+            <div class="faq-content-inner">
+              Você tem 7 dias para testar e avaliar o material. Se não ficar satisfeito, basta solicitar o reembolso integral.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- -------------------------------------------------------------
+         10. FOOTER
+         ------------------------------------------------------------- -->
+    <footer class="footer">
+      <p class="footer-disclaimer">
+        Este material possui finalidade exclusivamente educacional e informativa. Não substitui consulta, diagnóstico, prescrição ou tratamento por profissional de saúde habilitado.
+      </p>
+      <p class="footer-copyright">
+        &copy; <span id="current-year"></span> Atlas Visual da Infectologia. Todos os direitos reservados.
+      </p>
+    </footer>
+
+  </div> <!-- Fim page-container -->
+
+</body>
+
+</html>
