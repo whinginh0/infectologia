@@ -46,7 +46,7 @@ const initPage = () => {
       valorBonus3: "R$ 47,00",
       valorBonus4: "R$ 47,00",
       valorTotalDosBonus: "R$ 188,00",
-      precoDoPlanoCompleto: "R$ 47,00",
+      precoDoPlanoCompleto: "R$ 37,90",
       linkCheckoutBasico990: "https://pay.hotmart.com/EXEMPLO_BASICO",
       linkCheckoutPromocional1790: "https://pay.hotmart.com/EXEMPLO_PROMO",
       linkCheckoutPlanoCompleto: "https://pay.hotmart.com/EXEMPLO_COMPLETO",
@@ -276,41 +276,7 @@ const initPage = () => {
       });
     });
 
-    // --- MODAL PROMOCIONAL DO PLANO BÁSICO ---
-    const modal = document.getElementById("promo-modal");
-    const openModalBtn = document.getElementById("basic-plan-trigger");
-    const closeModalX = document.getElementById("close-modal-btn");
-    const declinePromoLink = document.getElementById("decline-promo-link");
 
-    if (modal) {
-      const openModal = () => {
-        modal.classList.add("active");
-        modal.setAttribute("aria-hidden", "false");
-        document.body.style.overflow = "hidden";
-        if (closeModalX) setTimeout(() => closeModalX.focus(), 100);
-      };
-
-      const closeModal = () => {
-        modal.classList.remove("active");
-        modal.setAttribute("aria-hidden", "true");
-        document.body.style.overflow = "";
-        if (openModalBtn) openModalBtn.focus();
-      };
-
-      if (openModalBtn) openModalBtn.addEventListener("click", openModal);
-      if (closeModalX) closeModalX.addEventListener("click", closeModal);
-      if (declinePromoLink) declinePromoLink.addEventListener("click", closeModal);
-
-      modal.addEventListener("click", (e) => {
-        if (e.target === modal) closeModal();
-      });
-
-      document.addEventListener("keydown", (e) => {
-        if (e.key === "Escape" && modal.classList.contains("active")) {
-          closeModal();
-        }
-      });
-    }
 
     // --- ANO AUTOMÁTICO NO RODAPÉ ---
     const currentYearSpan = document.getElementById("current-year");
