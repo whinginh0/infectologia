@@ -47,9 +47,9 @@ const initPage = () => {
       valorBonus4: "R$ 47,00",
       valorTotalDosBonus: "R$ 188,00",
       precoDoPlanoCompleto: "R$ 37,90",
-      linkCheckoutBasico990: "https://pay.hotmart.com/EXEMPLO_BASICO",
-      linkCheckoutPromocional1790: "https://pay.hotmart.com/EXEMPLO_PROMO",
-      linkCheckoutPlanoCompleto: "https://pay.hotmart.com/EXEMPLO_COMPLETO",
+      linkCheckoutBasico990: "https://pay.wiapy.com/95T9mm3kHt1",
+      linkCheckoutPromocional1790: "https://pay.wiapy.com/95T9mm3kHt1",
+      linkCheckoutPlanoCompleto: "https://pay.wiapy.com/yB9nre4MyVKu",
       linkTermosDeUso: "#termos",
       linkPoliticaDePrivacidade: "#privacidade",
       linkContato: "#contato",
@@ -190,25 +190,46 @@ const initPage = () => {
 
     const passUtmParams = () => {
       try {
-        const currentQueryParams = window.location.search;
-        if (!currentQueryParams) return;
+        const appendParamsToUrl = (hrefStr) => {
+          if (!hrefStr || hrefStr.startsWith("#") || hrefStr.startsWith("mailto:")) return hrefStr;
+          const search = window.location.search;
+          if (!search) return hrefStr;
 
-        const urlParams = new URLSearchParams(currentQueryParams);
+          try {
+            const targetUrl = new URL(hrefStr, window.location.origin);
+            const currentParams = new URLSearchParams(search);
+            currentParams.forEach((value, key) => {
+              targetUrl.searchParams.set(key, value);
+            });
+            return targetUrl.toString();
+          } catch (err) {
+            return hrefStr;
+          }
+        };
 
-        document.querySelectorAll("a").forEach(a => {
-          const href = a.getAttribute("href");
-          if (href && (href.startsWith("http://") || href.startsWith("https://"))) {
-            try {
-              const targetUrl = new URL(href);
-              urlParams.forEach((value, key) => {
-                targetUrl.searchParams.set(key, value);
-              });
-              a.setAttribute("href", targetUrl.toString());
-            } catch (err) {
-              console.warn("Error parsing URL: ", href, err);
+        const updateAllLinks = () => {
+          document.querySelectorAll("a").forEach(a => {
+            const href = a.getAttribute("href");
+            if (href && (href.includes("pay.wiapy.com") || href.startsWith("http://") || href.startsWith("https://"))) {
+              a.setAttribute("href", appendParamsToUrl(href));
+            }
+          });
+        };
+
+        // Update links immediately on page load
+        updateAllLinks();
+
+        // Real-time injection when lead clicks to buy
+        document.body.addEventListener("click", (e) => {
+          const link = e.target.closest("a");
+          if (link) {
+            const href = link.getAttribute("href");
+            if (href && (href.includes("pay.wiapy.com") || href.startsWith("http://") || href.startsWith("https://"))) {
+              link.setAttribute("href", appendParamsToUrl(href));
             }
           }
-        });
+        }, { capture: true });
+
       } catch (e) {
         console.error("Error passing UTM parameters:", e);
       }
